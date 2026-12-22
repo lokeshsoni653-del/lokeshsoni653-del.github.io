@@ -3,72 +3,165 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
-<title>Lokesh Kumar — Curriculum Vitae</title>
-<meta name="description" content="Curriculum Vitae of Lokesh Kumar — Software Engineering Researcher &amp; Lead Systems Architect (SAU Tando Jam, Expected July 2027 | ORCID: 0009-0006-6510-6393 | IEEE #99402233)."/>
+<title>Lokesh Kumar Sonaro — Curriculum Vitae (2027)</title>
+<meta name="description" content="Curriculum Vitae of Lokesh Kumar Sonaro — Software Engineering Researcher &amp; Systems Architect (SAU Tandojam, 2023 – Expected July 2027 | ORCID: 0009-0006-6510-6393 | IEEE #99402233)."/>
 <style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
+  * { box-sizing: border-box; }
   body {
-    font-family: 'Inter', Arial, sans-serif;
-    font-size: 9.2pt;
-    color: #1a1915;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 9pt;
+    line-height: 1.38;
+    color: #1a1f24;
     background: #e5e7eb;
+    margin: 0;
+    padding: 2rem 1rem 5rem;
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    padding: 2rem 1rem 5rem;
     min-height: 100vh;
   }
   .page {
-    background: #fff;
+    background: #ffffff;
     width: 210mm;
     max-width: 100%;
     padding: 11mm 13mm;
-    box-shadow: 0 8px 40px rgba(0,0,0,0.16);
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.14);
   }
-  .header { text-align: center; margin-bottom: 10px; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 8px; }
-  .header h1 { font-size: 20pt; font-weight: 700; letter-spacing: -0.4px; color: #0f172a; }
-  .header .role { font-size: 9.4pt; color: #1d4ed8; margin: 3px 0 6px; font-weight: 600; }
-  .contact-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 12px; font-size: 8.3pt; color: #334155; }
-  .contact-row a { color: #1d4ed8; text-decoration: none; }
-  .contact-row a:hover { text-decoration: underline; }
-  .section { margin-bottom: 9px; }
-  .section-title {
-    font-size: 9.6pt; font-weight: 700; color: #1d4ed8;
-    text-transform: uppercase; letter-spacing: 0.06em;
-    padding-bottom: 2px; border-bottom: 1.5px solid #bfdbfe;
-    margin-bottom: 5px;
+  .header {
+    border-bottom: 2px solid #143d2b;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
   }
-  .summary { font-size: 8.8pt; line-height: 1.48; color: #334155; }
-  .skills-table { width: 100%; border-collapse: collapse; }
-  .skills-table td { padding: 2px 4px; font-size: 8.5pt; vertical-align: top; line-height: 1.42; }
-  .skills-table td:first-child { font-weight: 700; color: #0f172a; white-space: nowrap; padding-right: 10px; width: 30%; }
-  .skills-table td:last-child { color: #334155; }
-  .item { margin-bottom: 6px; }
-  .item-header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-  .item-title { font-weight: 700; font-size: 9pt; color: #0f172a; }
-  .item-title a { color: #1d4ed8; text-decoration: none; font-weight: 500; font-size: 8pt; margin-left: 5px; }
-  .item-date { font-size: 8pt; color: #64748b; font-style: italic; }
-  .item-sub { font-size: 8.4pt; color: #1d4ed8; font-weight: 600; margin: 1px 0 2px; }
-  ul { padding-left: 15px; }
-  ul li { font-size: 8.5pt; color: #334155; line-height: 1.44; margin-bottom: 2px; }
-  ul li::marker { color: #2563eb; }
-  .item p { font-size: 8.5pt; color: #334155; line-height: 1.44; margin-top: 2px; }
+  .name {
+    font-size: 18pt;
+    font-weight: 800;
+    color: #143d2b;
+    letter-spacing: 0.4pt;
+    margin: 0 0 2px 0;
+  }
+  .headline {
+    font-size: 9.6pt;
+    font-weight: 600;
+    color: #2c4a3e;
+    margin: 0 0 5px 0;
+  }
+  .contact-line {
+    font-size: 8.3pt;
+    color: #333c44;
+    line-height: 1.48;
+  }
+  .contact-line a {
+    color: #143d2b;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .contact-line a:hover { text-decoration: underline; }
+  h2 {
+    font-size: 9.6pt;
+    font-weight: 700;
+    color: #143d2b;
+    text-transform: uppercase;
+    letter-spacing: 0.5pt;
+    border-bottom: 1px solid #b8c9c1;
+    padding-bottom: 2px;
+    margin: 12px 0 6px 0;
+    page-break-after: avoid;
+  }
+  .summary {
+    margin: 0 0 6px 0;
+    text-align: justify;
+  }
+  .entry {
+    margin-bottom: 7px;
+    page-break-inside: avoid;
+  }
+  .entry-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .entry-title {
+    font-weight: 700;
+    color: #11161a;
+    font-size: 9.1pt;
+  }
+  .entry-date {
+    font-size: 8.2pt;
+    color: #46545f;
+    white-space: nowrap;
+    font-weight: 600;
+  }
+  .entry-sub {
+    font-size: 8.3pt;
+    color: #2f4f40;
+    font-style: italic;
+    margin: 1px 0 3px 0;
+  }
+  .entry-sub a, .pub-meta a {
+    color: #143d2b;
+    text-decoration: none;
+  }
+  .entry-sub a:hover, .pub-meta a:hover { text-decoration: underline; }
+  ul {
+    margin: 2px 0 0 16px;
+    padding: 0;
+  }
+  li {
+    margin-bottom: 3px;
+    text-align: justify;
+  }
+  .skills-grid p {
+    margin: 0 0 4px 0;
+    text-align: justify;
+  }
+  .pub-item {
+    margin-bottom: 6px;
+    text-align: justify;
+    page-break-inside: avoid;
+  }
+  .pub-title {
+    font-weight: 700;
+    color: #11161a;
+  }
+  .pub-meta {
+    color: #2f4f40;
+    font-size: 8.2pt;
+  }
+  .ref-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .ref-item {
+    font-size: 8.6pt;
+    line-height: 1.38;
+  }
+  .footer-note {
+    margin-top: 12px;
+    padding-top: 6px;
+    border-top: 1px solid #ccd6d1;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 8pt;
+    color: #5a6670;
+  }
   .toolbar {
     position: fixed; bottom: 1.5rem; right: 1.5rem; display: flex; gap: 0.6rem; flex-wrap: wrap; z-index: 99;
   }
   .toolbar a, .toolbar button {
-    background: #2563eb; color: #fff; border: none; padding: 0.65rem 1.2rem;
+    background: #143d2b; color: #fff; border: none; padding: 0.65rem 1.2rem;
     border-radius: 8px; font-size: 0.85rem; font-weight: 700; cursor: pointer;
-    text-decoration: none; box-shadow: 0 4px 16px rgba(37,99,235,0.35);
+    text-decoration: none; box-shadow: 0 4px 16px rgba(20,61,43,0.35);
     font-family: inherit;
   }
   .toolbar a.secondary { background: #0f172a; box-shadow: 0 4px 16px rgba(15,23,42,0.3); }
   @media print {
-    body { background: #fff; padding: 0; }
-    .page { box-shadow: none; padding: 9mm 11mm; width: 100%; }
+    body { background: #fff; padding: 0; font-size: 7.95pt; line-height: 1.25; }
+    .page { box-shadow: none; padding: 8.5mm 11mm; width: 100%; }
     .no-print { display: none !important; }
     @page { size: A4; margin: 0; }
   }
@@ -81,155 +174,218 @@
 <body>
 <div class="page">
 
-  <!-- HEADER -->
   <div class="header">
-    <h1>Lokesh Kumar</h1>
-    <div class="role">Software Engineering Researcher &amp; Lead Systems Architect | Edge IoT, Low-Resource NLP &amp; Cybersecurity</div>
-    <div class="contact-row">
-      <span>Hyderabad / Tando Jam, Sindh, Pakistan</span>
-      <span><a href="mailto:lokeshsoni653@gmail.com">lokeshsoni653@gmail.com</a></span>
-      <span><a href="https://lokeshkumar.me" target="_blank" rel="noopener noreferrer">lokeshkumar.me</a></span>
-      <span><a href="https://orcid.org/0009-0006-6510-6393" target="_blank" rel="noopener noreferrer">ORCID: 0009-0006-6510-6393</a></span>
-      <span><a href="https://scholar.google.com/citations?user=NsmEvqMAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></span>
-      <span><a href="https://github.com/lokeshsoni653-del" target="_blank" rel="noopener noreferrer">GitHub</a></span>
-      <span>IEEE Student Member #99402233</span>
+    <div class="name">LOKESH KUMAR SONARO</div>
+    <div class="headline">Software Engineering Researcher &amp; Systems Architect | Applied AI, Low-Resource NLP &amp; Cybersecurity</div>
+    <div class="contact-line">
+      Mithi (Tharparkar) &amp; Tandojam, Sindh, Pakistan &nbsp;|&nbsp; Email: <a href="mailto:lokeshsoni653@gmail.com">lokeshsoni653@gmail.com</a> &nbsp;|&nbsp; Portfolio: <a href="https://lokeshkumar.me" target="_blank" rel="noopener noreferrer">lokeshkumar.me</a><br>
+      LinkedIn: <a href="https://www.linkedin.com/in/lokesh-kumar-sonaro" target="_blank" rel="noopener noreferrer">linkedin.com/in/lokesh-kumar-sonaro</a> &nbsp;|&nbsp; ORCID: <a href="https://orcid.org/0009-0006-6510-6393" target="_blank" rel="noopener noreferrer">0009-0006-6510-6393</a> &nbsp;|&nbsp; Google Scholar: <a href="https://scholar.google.com/citations?user=NsmEvqMAAAAJ" target="_blank" rel="noopener noreferrer">NsmEvqMAAAAJ</a> &nbsp;|&nbsp; GitHub: <a href="https://github.com/lokeshsoni653-del" target="_blank" rel="noopener noreferrer">lokeshsoni653-del</a> &nbsp;|&nbsp; IEEE: #99402233
     </div>
   </div>
 
-  <!-- PROFILE SUMMARY -->
-  <div class="section">
-    <div class="section-title">Research &amp; Engineering Profile</div>
-    <p class="summary">
-      Final-year BS Software Engineering candidate at Sindh Agriculture University (SAU), Tando Jam (<strong>CGPA: 3.00 / 4.0</strong>; <strong>3.65 GPA</strong> in advanced third-year coursework; <strong>Expected Graduation: July 2027</strong>). Author of <strong>4 CERN Zenodo open-access research records</strong> with persistent DataCite DOIs, creator of the first MIT-licensed 1,000-utterance Dhatki agricultural NLP corpus on Hugging Face, and co-author of a joint SAU–MUET Agri-Logistics IDAS research preprint with Prof. Dr. Bhawani Shankar Chowdhry (field-partnered with SPO Pakistan). Focused on offline-first cyber-physical Edge IoT, low-resource vernacular NLP, mobile APK security forensics, and resilient full-stack engineering.
-    </p>
-  </div>
+  <h2>Professional Summary &amp; Research Focus</h2>
+  <p class="summary">
+    Final-year Bachelor of Science in Software Engineering student at Sindh Agriculture University (SAU), Tandojam (2023 – Expected July 2027; CGPA 3.00/4.00; Peak Semester 6 GPA 3.65/4.00; Semesters 1–7 Passed; English Medium of Instruction), focusing on applied artificial intelligence, low-resource Indo-Aryan vernacular NLP (Dhatki/Sindhi), geospatial routing, and production LLM/full-stack systems. Lead Systems Architect and student proposal author for the EPICS in IEEE community service grant initiative (<em>Agri-Logistics IDAS</em>) mentored by IEEE Life Senior Member Prof. Dr. Bhawani Shankar Chowdhry (MUET Jamshoro) in collaboration with Strengthening Participatory Organization (SPO) Sindh. Author of four open-access technical reports and policy briefs on CERN Zenodo with permanent DataCite DOIs, an open-source Dhatki NLP seed dataset on Hugging Face, and published public-policy commentary in national English press (<em>Minute Mirror</em>).
+  </p>
 
-  <!-- EDUCATION -->
-  <div class="section">
-    <div class="section-title">Education</div>
-    <div class="item">
-      <div class="item-header">
-        <span class="item-title">Sindh Agriculture University (SAU), Tando Jam — BS in Software Engineering</span>
-        <span class="item-date">2022 – Expected July 2027</span>
-      </div>
-      <p><strong>CGPA: 3.00 / 4.0</strong> (3.65 GPA in advanced third-year engineering coursework: Formal Methods, Software Architecture, Information Security, AI &amp; ML, Database Systems, Operating Systems, Computer Networks).</p>
+  <h2>1. Education</h2>
+  <div class="entry">
+    <div class="entry-top">
+      <span class="entry-title">Bachelor of Science in Software Engineering (BS-SE) — CGPA: 3.00 / 4.00 (Peak Semester 6 GPA: 3.65 / 4.00)</span>
+      <span class="entry-date">2023 – Expected July 2027</span>
     </div>
-    <div class="item">
-      <div class="item-header">
-        <span class="item-title">Higher Secondary School Certificate (HSC-II Pre-Medical) — BISE Mirpurkhas</span>
-        <span class="item-date">2023 (Improved)</span>
-      </div>
-      <p><strong>94.18% (1,036 / 1,100 · Grade A-1)</strong> — Physics 193/200, Chemistry 193/200, Biology 194/200.</p>
-    </div>
-  </div>
-
-  <!-- RESEARCH & PUBLICATIONS -->
-  <div class="section">
-    <div class="section-title">Research Preprints, Technical Reports &amp; Public Writing</div>
+    <div class="entry-sub">Information Technology Centre (ITC), Sindh Agriculture University (SAU), Tandojam, Pakistan (Reg. No. 2K22-SE-42; Semesters 1–7 Passed, Dec 2026)</div>
     <ul>
-      <li><strong>Resilient Edge-Computing Architectures for Precision Agritech Under Extreme Arid Conditions: The Thar Desert Telemetry Blueprint</strong> — Sole Author, CERN Zenodo Technical Report (Nov 2026) | <a href="https://doi.org/10.5281/zenodo.23970079" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23970079</a>. Documents Agri-IDAS achieving 99.4% packet integrity over 12-hour blackouts and 38.6% irrigation water savings at 48°C.</li>
-      <li><strong>Benchmarking Intent Classification in Extremely Low-Resource Indo-Aryan Dialects: An Empirical Study on Dhatki Agricultural Telemetry</strong> — Sole Author, CERN Zenodo Preprint (Nov 2026) | <a href="https://doi.org/10.5281/zenodo.23958454" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23958454</a> | Dataset: <a href="https://huggingface.co/datasets/lokeshsonara/dhatki-agri-intents" target="_blank" rel="noopener noreferrer">Hugging Face</a>. Benchmarks deterministic lexical routing (0.0034 ms parse) vs. custom vernacular BPE + INT8 DistilBERT (89.4% Micro-F1 at 14.2 ms edge CPU latency).</li>
-      <li><strong>The Broken Ladder: Generative AI, Digital Feudalism, and the Structural Collapse of Entry-Level Tech Employment for Global South Graduates</strong> — Sole Author, CERN Zenodo Whitepaper (Nov 2026) | <a href="https://doi.org/10.5281/zenodo.23959079" target="_blank" rel="noopener noreferrer">v1 DOI: 10.5281/zenodo.23959079</a> (Concept DOI: 10.5281/zenodo.23959078, indexed in the open-research tracker AI Fault Line).</li>
-      <li><strong>Do States Eat Their Own? Predatory Debt, Digital Blackmail &amp; Thar's Suicide Crisis</strong> — Shewa Ram Suthar (SPO Sindh) &amp; Lokesh Kumar, CERN Zenodo Policy Brief (Nov 2026) | <a href="https://doi.org/10.5281/zenodo.23955391" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23955391</a>. Static APK forensics &amp; FIA/SECP socio-legal intervention framework.</li>
-      <li><strong>Agri-Logistics IDAS Joint Research Preprint (SAU &amp; MUET)</strong> — with Prof. Dr. Bhawani Shankar Chowdhry (Sitara-e-Imtiaz, MUET) &amp; SPO Pakistan (Oct 2026). Rectified 17.07% OSRM routing error (t=4.892, p=0.0017), 747.92 ms voice turnaround (&lt;1.0 s ISO 26262), backed by an EPICS in IEEE $9,175 grant dossier.</li>
-      <li><strong>National Press Op-Ed:</strong> "Why Fuel Cuts Rarely Reach the Kitchen Table", <em>Minute Mirror</em> (Dec 2, 2026) — <a href="https://minutemirror.com.pk/why-fuel-cuts-rarely-reach-the-kitchen-table-668344/" target="_blank" rel="noopener noreferrer">minutemirror.com.pk</a>.</li>
+      <li><strong>Core Coursework:</strong> Artificial Intelligence, Data Structures &amp; Algorithms, Formal Methods in Software Engineering, Software Architecture &amp; Design, Information Security, Database Systems, Operating Systems, Computer Networks, Web Engineering, Computer Graphics.</li>
+      <li><strong>Medium of Instruction:</strong> English (Certified via Official SAU University Notification No. ENG 375).</li>
     </ul>
   </div>
 
-  <!-- FLAGSHIP ENGINEERING SYSTEMS -->
-  <div class="section">
-    <div class="section-title">Flagship Deployed Systems (5 Production &amp; Research Builds)</div>
-    <div class="item">
-      <div class="item-title">1. Agri-IDAS: Offline-First Arid Edge Telemetry &amp; Irrigation Platform <a href="https://agri-idas.tech/" target="_blank" rel="noopener noreferrer">agri-idas.tech ↗</a></div>
-      <p>ESP32-S3/STM32 sensor nodes, 868 MHz LoRa (5.2 km LOS), solar MPPT harvesting, SQLite ring-buffer gateways, GPRS fallback, and InfluxDB HUD delivering 99.4% telemetry integrity and 38.6% water savings under 48°C Thar desert conditions.</p>
+  <div class="entry">
+    <div class="entry-top">
+      <span class="entry-title">Higher Secondary School Certificate (HSC-II, Pre-Medical) — Grade A-1 (94.18% | 1036 / 1100)</span>
+      <span class="entry-date">2020 – 2022 (Improved 2023)</span>
     </div>
-    <div class="item">
-      <div class="item-title">2. Dhatki-Agri-Intents: Low-Resource Vernacular NLP Pipeline &amp; Open Corpus <a href="https://huggingface.co/datasets/lokeshsonara/dhatki-agri-intents" target="_blank" rel="noopener noreferrer">Hugging Face ↗</a></div>
-      <p>First 1,000-utterance MIT-licensed Dhatki/Sindhi agricultural intent dataset (Parquet) paired with dual-path edge inference: 0.0034 ms deterministic lexical baseline router and 14.2 ms INT8 DistilBERT neural classifier (89.4% Micro-F1).</p>
-    </div>
-    <div class="item">
-      <div class="item-title">3. Cyber-Extortion Defense: Predatory Loan APK Forensics &amp; Policy Platform <a href="https://doi.org/10.5281/zenodo.23955391" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
-      <p>Static Android APK permission auditing (READ_CONTACTS, SMS/gallery exfiltration, C2 telemetry) mapped to FIA cybercrime takedown workflows and SPO Sindh grassroots protection protocols.</p>
-    </div>
-    <div class="item">
-      <div class="item-title">4. S-Jeewlani Jewellers: Live Bullion E-Commerce Web &amp; Google Play Store App <a href="https://sjeewlanijewellers.com/" target="_blank" rel="noopener noreferrer">sjeewlanijewellers.com ↗</a></div>
-      <p>Production commercial platform built with Next.js 15, React, and Android (published on Google Play Store), featuring automated Sindh Sarafa live gold rate synchronization, 24K/22K pricing algorithms, and WhatsApp alerts.</p>
-    </div>
-    <div class="item">
-      <div class="item-title">5. NexusOmni: AI Legal Contract Clause &amp; Liability Risk Engine <a href="https://nexus-omni-tdue.vercel.app/" target="_blank" rel="noopener noreferrer">Live App ↗</a></div>
-      <p>NLP clause extraction engine scoring 0–100 liability exposure across NDAs, indemnity, IP assignment, and termination clauses with actionable redline guidance.</p>
-    </div>
+    <div class="entry-sub">Sadique Faqeer Govt. Boys Degree College, Mithi, Tharparkar | BISE Mirpurkhas (Physics 193/200, Chemistry 193/200, Biology 194/200; SSC-II Grade A, 611/850, 2020)</div>
   </div>
 
-  <!-- EXPERIENCE -->
-  <div class="section">
-    <div class="section-title">Work Experience (3 Internships Completed)</div>
-    <div class="item">
-      <div class="item-header">
-        <span class="item-title">Alkhidmat Foundation Pakistan — Summer Intern, Volunteer Management Dept.</span>
-        <span class="item-date">Jun 30 – Aug 30, 2026 · Ref: AKFP/VM/2883</span>
-      </div>
-      <ul>
-        <li>Coordinated volunteer mobilization, community outreach registration workflows, and operational field reporting across regional welfare programs; conferred the <strong>Achievement Award</strong> and formal Completion Letter.</li>
-      </ul>
-    </div>
-    <div class="item">
-      <div class="item-header">
-        <span class="item-title">Pakistan Hindu Council — Data, Operations &amp; AI Intern</span>
-        <span class="item-date">Mar 26 – May 7, 2026 · Hybrid</span>
-      </div>
-      <ul>
-        <li>Automated decentralized Python/Pandas data pipelines with privacy anonymization schemas and prototyped NLP/RAG internal knowledge retrieval tools to reduce reporting latency across regional hubs.</li>
-      </ul>
-    </div>
-    <div class="item">
-      <div class="item-header">
-        <span class="item-title">Interns Pakistan — Web Development Intern</span>
-        <span class="item-date">Dec 2024 – Jan 2025 · Remote</span>
-      </div>
-      <ul>
-        <li>Delivered responsive sprint-based front-end interfaces under strict functional criteria; Founder Shahzaib Khan noted performance exceeded expectations (Certificate ID: IPB5078277).</li>
-      </ul>
-    </div>
-  </div>
+  <h2>2. Applied AI, Research &amp; Production Engineering Projects</h2>
 
-  <!-- TECHNICAL COMPETENCIES -->
-  <div class="section">
-    <div class="section-title">Core Engineering Domains (WEF 2027 Aligned)</div>
-    <table class="skills-table">
-      <tr>
-        <td>AI, NLP &amp; Agentic Systems</td>
-        <td>Python, Hugging Face Datasets, Custom BPE Tokenization, INT8 Edge Quantization, DistilBERT/IndicBERT, RAG Pipelines, Gemini API, Pandas, NumPy</td>
-      </tr>
-      <tr>
-        <td>Cybersecurity &amp; Privacy</td>
-        <td>Android APK Static Permission Forensics, Privacy-Preserving Data Anonymization, Threat Modeling, Google Cybersecurity Foundations, SOC Telemetry</td>
-      </tr>
-      <tr>
-        <td>Edge IoT &amp; Geospatial</td>
-        <td>ESP32-S3 / STM32, Sub-GHz LoRa (868 MHz), Solar MPPT, SQLite Ring-Buffers, OSRM Graph Routing, NetworkX, Folium / Leaflet GIS, InfluxDB</td>
-      </tr>
-      <tr>
-        <td>Full-Stack &amp; Cloud</td>
-        <td>Next.js 15, React, TypeScript / JavaScript ES6+, SQL, Android (Google Play Store SDLC), Vercel, Docker, Git/GitHub, CI/CD, Technical Leadership</td>
-      </tr>
-    </table>
-  </div>
-
-  <!-- VERIFIED CREDENTIALS -->
-  <div class="section">
-    <div class="section-title">Selected Verified Credentials &amp; Honors (16 Total)</div>
+  <div class="entry">
+    <div class="entry-top">
+      <span class="entry-title">Agri-Logistics IDAS — Offline-First AgriTech Routing, Telemetry &amp; Vernacular Voice Prototype</span>
+      <span class="entry-date">2026</span>
+    </div>
+    <div class="entry-sub">Lead Systems Architect &amp; EPICS in IEEE Grant Proposal Author | Live Prototype: <a href="https://agri-idas.tech/" target="_blank" rel="noopener noreferrer">agri-idas.tech</a> | <a href="https://doi.org/10.5281/zenodo.23970079" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23970079</a></div>
     <ul>
-      <li><strong>IEEE Student Member (#99402233)</strong> &amp; <strong>IEEE Computer Society Member (2026)</strong>; IEEE Karachi Section SAC Talk Series (Aug 2026).</li>
-      <li><strong>LUMSx &amp; PepsiCo (Roshan Kal Academy):</strong> Business Communication &amp; AI for Professionals (Oct 2026) · <strong>Google:</strong> Foundations of Cybersecurity (ID: 3NZWPQQJBMQ5) &amp; Agile Essentials (2026).</li>
-      <li><strong>IBM:</strong> Software Engineering · <strong>DeepLearning.AI:</strong> AI For Everyone · <strong>University of Michigan:</strong> Python · <strong>World Bank Group:</strong> Sustainable MSME Finance · <strong>Nestlé:</strong> NESTGEN 2026 (16-Module Suite) · <strong>National Talent Award</strong> (2025) &amp; <strong>Alkhidmat Achievement Award</strong> (2026).</li>
+      <li>Designed and deployed an offline-capable AgriTech software prototype targeting smallholder farmers and rural freight drivers across Lower Sindh corridors (Kunri, Mirpurkhas, Badin/Tharparkar), combining Open Source Routing Machine (OSRM) road-aware routing with FAO-56 evapotranspiration irrigation modeling and a vernacular Sindhi/Dhatki voice guidance workflow.</li>
+      <li>Authored the system blueprint (ESP32/LoRa solar-assisted edge telemetry architecture) and EPICS in IEEE community proposal under the mentorship of Prof. Dr. Bhawani Shankar Chowdhry with grassroots field input from SPO Sindh; submitted to National Idea Bank V (ASPIRE Pakistan, In Review).</li>
     </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-top">
+      <span class="entry-title">Dhatki-Agri-Intents — Low-Resource Vernacular NLP Seed Corpus &amp; Edge Inference Study</span>
+      <span class="entry-date">2026</span>
+    </div>
+    <div class="entry-sub">Sole Researcher | Hugging Face: <a href="https://huggingface.co/datasets/lokeshsonara/dhatki-agri-intents" target="_blank" rel="noopener noreferrer">lokeshsonara/dhatki-agri-intents</a> | <a href="https://doi.org/10.5281/zenodo.23958454" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23958454</a></div>
+    <ul>
+      <li>Curated and open-sourced an MIT-licensed agricultural intent seed dataset on Hugging Face for the unstandardized Dhatki Indo-Aryan dialect, accompanied by an open-access CERN Zenodo technical preprint exploring lexical/phonetic routing and quantized transformer pipelines for low-resource agricultural voice interfaces.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-top">
+      <span class="entry-title">SynthPolis &amp; VoltSense — Interactive Multi-Agent AI Observatory &amp; Engineering Telemetry Apps</span>
+      <span class="entry-date">2026</span>
+    </div>
+    <div class="entry-sub">Creator &amp; Full-Stack Developer | Live: <a href="https://synthpolis.vercel.app/" target="_blank" rel="noopener noreferrer">synthpolis.vercel.app</a> &amp; <a href="https://huggingface.co/spaces/lokeshsonara/voltsense-se602" target="_blank" rel="noopener noreferrer">huggingface.co/spaces/lokeshsonara/voltsense-se602</a></div>
+    <ul>
+      <li>Engineered and deployed <strong>SynthPolis</strong> (multi-agent AI simulation observatory backed by PostgreSQL/Supabase RLS and pgvector) and <strong>VoltSense</strong> (interactive engineering analytics space on Hugging Face Spaces), demonstrating full-stack AI prototyping and live cloud deployment.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-top">
+      <span class="entry-title">NexusOmni (ContractIQ) — LLM Legal Contract Risk Scoring Capstone (Final Year Project)</span>
+      <span class="entry-date">2026</span>
+    </div>
+    <div class="entry-sub">SAU BS-SE Capstone FYP | Live App: <a href="https://nexus-omni-tdue.vercel.app/" target="_blank" rel="noopener noreferrer">nexus-omni-tdue.vercel.app</a> | Next.js, TypeScript, LLM Pipelines</div>
+    <ul>
+      <li>Engineered an AI-powered legal contract triage web application that ingests uploaded NDAs, leases, and service agreements, detects high-risk liability clauses via structured LLM pipelines, assigns interpretable risk scores, and exports audit summaries.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-top">
+      <span class="entry-title">S-Jeewlani Jewellers — Commercial Bullion E-Commerce Platform &amp; Google Play Android App</span>
+      <span class="entry-date">2026</span>
+    </div>
+    <div class="entry-sub">Lead Full-Stack &amp; Mobile Architect | Live: <a href="https://www.sjeewlanijewellers.com/" target="_blank" rel="noopener noreferrer">sjeewlanijewellers.com</a> + Google Play Store | Next.js 15, TypeScript, React, Vercel</div>
+    <ul>
+      <li>Delivered complete SDLC architecture for a live commercial bullion business: automated Sindh Sarafa 24K/22K rate syncing, transparent weight and making-charge pricing formulas, automated daily rate alerts, and a companion Android app published on Google Play.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-top">
+      <span class="entry-title">Cyber-Extortion Defense — Predatory Microcredit APK Forensics &amp; Policy Framework</span>
+      <span class="entry-date">2026</span>
+    </div>
+    <div class="entry-sub">Co-Author &amp; Systems Auditor with Strengthening Participatory Organization (SPO Sindh) | <a href="https://doi.org/10.5281/zenodo.23955391" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23955391</a></div>
+    <ul>
+      <li>Audited unlicensed mobile loan-app Android APK permission topologies (covert contact, gallery, and GPS access risks) and co-authored a socio-legal defense framework outlining FIA cybercrime, SECP regulatory, and grassroots community safeguards.</li>
+    </ul>
+  </div>
+
+  <h2>3. Core Technical Competencies &amp; Languages</h2>
+  <div class="skills-grid">
+    <p><strong>AI, Low-Resource NLP &amp; LLM Systems:</strong> Python (Advanced), Transformer Fine-Tuning &amp; Quantization Concepts, Custom Tokenization, RAG &amp; Agentic LLM Workflows, pgvector, Hugging Face Datasets &amp; Spaces, Gemini API, Pandas, NumPy.</p>
+    <p><strong>Cybersecurity, Geospatial &amp; Edge Prototyping:</strong> Android APK Permission Auditing, Privacy-Compliant Data Anonymization, PostgreSQL/Supabase RLS, OSRM Graph Routing, Folium / Leaflet GIS, ESP32 / LoRa Architecture Design, SQLite Ring-Buffers.</p>
+    <p><strong>Full-Stack &amp; Cloud Engineering:</strong> Next.js 15, React, TypeScript, JavaScript ES6+, SQL (PostgreSQL, MySQL, SQLite), Streamlit, Docker, Google Cloud Platform (GCP), Vercel, Git/GitHub, Linux/Bash.</p>
+    <p><strong>Languages:</strong> Dhatki (Native), Sindhi (Native), Urdu (C2 Bilingual), English (C1 Proficient — Official SAU English Medium of Instruction Certified).</p>
+  </div>
+
+  <h2>4. Open-Access Technical Reports, Preprints &amp; Manuscripts</h2>
+
+  <div class="pub-item">
+    <div class="pub-title">[1] L. Kumar, "Resilient Edge-Computing Architectures for Precision Agritech Under Extreme Arid Conditions: The Thar Desert Telemetry Blueprint"</div>
+    <div class="pub-meta">CERN Zenodo Open Research Archive (Technical Report) | Nov 5, 2026 | <a href="https://doi.org/10.5281/zenodo.23970079" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23970079</a></div>
+    <div>Presents hardware-software co-design concepts, thermal calibration modeling, and FAO-56 Penman-Monteith irrigation scheduling architecture tailored for arid Thar environments.</div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-title">[2] L. Kumar, "Benchmarking Intent Classification in Extremely Low-Resource Indo-Aryan Dialects: An Empirical Study on Dhatki Agricultural Telemetry"</div>
+    <div class="pub-meta">CERN Zenodo Open Research Archive (Technical Preprint) | Nov 4, 2026 | <a href="https://doi.org/10.5281/zenodo.23958454" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23958454</a></div>
+    <div>Documents the open-source Dhatki agricultural intent seed dataset on Hugging Face and evaluates lightweight lexical and transformer-based intent classification workflows for edge devices.</div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-title">[3] L. Kumar, "The Broken Ladder: Generative AI, Digital Feudalism, and the Structural Collapse of Entry-Level Tech Employment for Global South Graduates"</div>
+    <div class="pub-meta">CERN Zenodo Open Research Archive (Socio-Technical Whitepaper) | Nov 4, 2026 | <a href="https://doi.org/10.5281/zenodo.23959079" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23959079</a> (Concept DOI: <a href="https://doi.org/10.5281/zenodo.23959078" target="_blank" rel="noopener noreferrer">10.5281/zenodo.23959078</a>)</div>
+    <div>Examines shifts in entry-level software hiring under generative AI automation and proposes a four-pillar sovereign AI curriculum and policy framework for developing economies; indexed in the open-research tracker AI Fault Line.</div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-title">[4] S. R. Suthar &amp; L. Kumar, "Do States Eat Their Own? Predatory Debt, Digital Blackmail &amp; Thar's Suicide Crisis: A Socio-Legal &amp; Policy Intervention Brief"</div>
+    <div class="pub-meta">CERN Zenodo Open Research Archive (Policy Brief with SPO Sindh) | Nov 4, 2026 | <a href="https://doi.org/10.5281/zenodo.23955391" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23955391</a></div>
+    <div>Analyzes unlicensed digital-lending APK coercion and socio-economic distress in rural Sindh, formulating a tripartite FIA, SECP, and community-level mitigation protocol.</div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-title">[5] L. Kumar &amp; B. S. Chowdhry, "Bridging the Digital Literacy Gap in Rural Agri-Logistics: A Trilingual, Context-Aware Intelligent Driver Assistance System"</div>
+    <div class="pub-meta">SAU Tandojam &amp; MUET Jamshoro Joint Manuscript (In Preparation for IEEE Venue) | Oct 2026</div>
+    <div>Integrates OSRM road-aware routing with trilingual voice assistance workflows for low-literacy rural freight drivers across Lower Sindh agricultural corridors.</div>
+  </div>
+
+  <h2>5. Published National Press Commentary</h2>
+  <div class="pub-item">
+    <div class="pub-title">L. Kumar, "Why Fuel Cuts Rarely Reach the Kitchen Table" — <em>Minute Mirror</em> (Opinion / Economic Policy)</div>
+    <div class="pub-meta">Published December 2, 2026 | <a href="https://minutemirror.com.pk/why-fuel-cuts-rarely-reach-the-kitchen-table-668344/" target="_blank" rel="noopener noreferrer">minutemirror.com.pk/why-fuel-cuts-rarely-reach-the-kitchen-table-668344/</a></div>
+    <div>Analyzes Pakistan's asymmetric fuel-to-freight pricing dynamics keeping essential food prices elevated after diesel reductions, and advocates bidirectional freight-tariff mechanisms.</div>
+  </div>
+
+  <h2>6. Work &amp; Internship Experience</h2>
+
+  <div class="entry">
+    <div class="entry-top">
+      <span class="entry-title">Summer Intern — Volunteer Management &amp; Operations Department</span>
+      <span class="entry-date">June 30 – August 30, 2026 (8 Weeks)</span>
+    </div>
+    <div class="entry-sub">Alkhidmat Foundation Pakistan (Ref: AKFP/VM/2883) — Awarded Official Achievement Award &amp; Completion Letter</div>
+    <ul>
+      <li>Coordinated volunteer mobilization workflows, centralized registration database consolidation, and regional welfare program field reporting under senior department leadership.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-top">
+      <span class="entry-title">Data, Operations &amp; AI Intern</span>
+      <span class="entry-date">March 26 – May 7, 2026 (6 Weeks, Hybrid)</span>
+    </div>
+    <div class="entry-sub">Pakistan Hindu Council (PHC)</div>
+    <ul>
+      <li>Restructured manual decentralized data collection into automated Python/Pandas reporting pipelines with privacy-compliant anonymization schemas and prototyped NLP/RAG retrieval tools for non-technical staff.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-top">
+      <span class="entry-title">Web Development Intern</span>
+      <span class="entry-date">December 2024 – January 2025 (4 Weeks)</span>
+    </div>
+    <div class="entry-sub">Interns Pakistan (Career Accelerator Program) — Endorsed by Founder Shahzaib Khan ("performance exceeded expectations")</div>
+    <ul>
+      <li>Delivered responsive modular front-end web interfaces under weekly sprint deadlines using HTML5, CSS3, and modern JavaScript.</li>
+    </ul>
+  </div>
+
+  <h2>7. Memberships, Leadership &amp; Verified Credentials</h2>
+  <ul>
+    <li><strong>IEEE Memberships &amp; Community Leadership:</strong> Active IEEE Student Member (<code>#99402233</code>, IEEE Karachi Section, valid through Dec 2027), IEEE Robotics &amp; Automation Society (RAS) Member, IEEE Computer Society Member, and IEEE Women in Engineering (WIE) Member; Lead Student Proposal Author for the EPICS in IEEE Agri-Logistics IDAS initiative; active participant in NIC Hyderabad &amp; P@SHA forums.</li>
+    <li><strong>LUMSx &amp; PepsiCo Roshan Kal Academy (ilmX):</strong> <em>Business Communication and AI for Professionals</em> (Oct 28, 2026).</li>
+    <li><strong>Google (Coursera):</strong> <em>Foundations of Cybersecurity</em> (ID: 3NZWPQQJBMQ5, Jun 2026) &amp; <em>Google Agile Essentials 3-Course Specialization</em> (ID: GZW3MCSAGXNX, Jun 2026).</li>
+    <li><strong>IBM, DeepLearning.AI &amp; University of Michigan (Coursera):</strong> <em>Introduction to Software Engineering</em> (ID: E42GWWF22X5S), <em>AI For Everyone</em>, and <em>Programming for Everybody — Python</em> (Aug 2026).</li>
+    <li><strong>World Bank Group, Nestlé &amp; National Honors:</strong> <em>Sustainable MSME Finance for Financial Institutions</em> (World Bank), Nestlé NESTGEN 2026 E-Learning Sprint, National Talent Award (Great Future Talent Olympiad).</li>
+  </ul>
+
+  <h2>8. Academic &amp; Institutional Referees (Signed References Provided Directly to Committees)</h2>
+  <div class="ref-grid">
+    <div class="ref-item"><strong>1. Prof. Dr. Bhawani Shankar Chowdhry (S.I.)</strong> — Professor Emeritus &amp; Advisor, Mehran University of Engineering &amp; Technology (MUET), Jamshoro; IEEE Life Senior Member (Karachi Section). Mentor on Agri-Logistics IDAS manuscript and EPICS in IEEE proposal.</div>
+    <div class="ref-item"><strong>2. Prof. Dr. Mir Sajjad Hussain Talpur</strong> — Director ITC &amp; Professor of Computer Science, Sindh Agriculture University (SAU), Tandojam (PhD, CSU China). Academic supervisor endorsing upper-division academic progression (3.65 peak GPA) and engineering maturity.</div>
+    <div class="ref-item"><strong>3. Dr. Arif Hussain Magsi</strong> — Academic Coordinator &amp; Lecturer, ITC, Sindh Agriculture University (SAU), Tandojam (PhD, BUPT Beijing). Faculty referee commending end-to-end SDLC engineering and commercial deployment.</div>
+    <div class="ref-item"><strong>4. Shewa Ram Suthar</strong> — Program Manager (Sindh), Strengthening Participatory Organization (SPO). Official NPO Support Letter endorsing grassroots Agri-Logistics IDAS collaboration.</div>
+  </div>
+
+  <div class="footer-note">
+    <span>Lokesh Kumar Sonaro — Public Web Curriculum Vitae (2027)</span>
+    <span>ORCID: 0009-0006-6510-6393 &nbsp;·&nbsp; lokeshkumar.me</span>
   </div>
 
 </div>
 
 <div class="toolbar no-print">
-  <a href="assets/Lokesh_Kumar_Resume.pdf?v=2027_v1" download>⬇ Download Official PDF</a>
+  <a href="assets/Lokesh_Kumar_Resume.pdf?v=2027_v2" download>⬇ Download Official PDF</a>
   <button onclick="window.print()">🖨️ Print Page</button>
   <a href="index.html" class="secondary">← Back to Portfolio</a>
 </div>

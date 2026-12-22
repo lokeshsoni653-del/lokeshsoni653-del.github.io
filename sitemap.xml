@@ -2,128 +2,128 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://lokeshkumar.me/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/research.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://lokeshkumar.me/about.html</loc>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://lokeshkumar.me/projects.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lokeshkumar.me/projects.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <loc>https://lokeshkumar.me/resume.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lokeshkumar.me/assets/Lokesh_Kumar_Resume.pdf</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://lokeshkumar.me/about.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://lokeshkumar.me/education.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/experience.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/skills.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/certifications.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/testimonials.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/contact.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/papers/edge-agritech-thar-desert.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/assets/Agri_IDAS_Thar_Desert_Edge_Agritech_Blueprint_Lokesh_Kumar.pdf</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>yearly</changefreq>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/papers/dhatki-low-resource-nlp.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/assets/Dhatki_Low_Resource_NLP_Technical_Preprint_Lokesh_Kumar.pdf</loc>
-    <lastmod>2026-11-04</lastmod>
-    <changefreq>yearly</changefreq>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/papers/broken-ladder-digital-feudalism.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/assets/Broken_Ladder_Digital_Feudalism_AI_Whitepaper_Lokesh_Kumar.pdf</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/papers/thar-suicide-policy-brief.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/assets/Do_States_Eat_Their_Own_Thar_Suicide_Crisis_Policy_Brief.pdf</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://lokeshkumar.me/papers/agri-logistics-idas.html</loc>
-    <lastmod>2026-10-01</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lokeshkumar.me/assets/AgriLogistics_IDAS_IEEE_TechRxiv_Paper.pdf</loc>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>yearly</changefreq>
     <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://lokeshkumar.me/assets/IEEE_13_Step_Research_Audit_Dossier.pdf</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 </urlset>
