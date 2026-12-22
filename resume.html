@@ -14,10 +14,11 @@
     color: #1a1f24;
     background: #e5e7eb;
     margin: 0;
-    padding: 2rem 1rem 5rem;
+    padding: 1.25rem 1rem 3rem;
     display: flex;
-    justify-content: center;
-    align-items: flex-start;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.9rem;
     min-height: 100vh;
   }
   .page {
@@ -150,15 +151,20 @@
     color: #5a6670;
   }
   .toolbar {
-    position: fixed; bottom: 1.5rem; right: 1.5rem; display: flex; gap: 0.6rem; flex-wrap: wrap; z-index: 99;
+    width: 100%; max-width: 210mm; display: flex; justify-content: flex-end; gap: 0.6rem; flex-wrap: wrap;
   }
   .toolbar a, .toolbar button {
-    background: #143d2b; color: #fff; border: none; padding: 0.65rem 1.2rem;
-    border-radius: 8px; font-size: 0.85rem; font-weight: 700; cursor: pointer;
-    text-decoration: none; box-shadow: 0 4px 16px rgba(20,61,43,0.35);
+    background: #143d2b; color: #fff; border: none; padding: 0.55rem 1rem;
+    border-radius: 8px; font-size: 0.82rem; font-weight: 700; cursor: pointer;
+    text-decoration: none; box-shadow: 0 3px 12px rgba(20,61,43,0.25);
     font-family: inherit;
   }
-  .toolbar a.secondary { background: #0f172a; box-shadow: 0 4px 16px rgba(15,23,42,0.3); }
+  .toolbar a.secondary { background: #0f172a; box-shadow: 0 3px 12px rgba(15,23,42,0.22); }
+  @media (max-width: 720px) {
+    body { padding: 0.9rem 0.6rem 2.5rem; }
+    .page { width: 100%; padding: 1.25rem 1rem; }
+    .toolbar { justify-content: center; }
+  }
   @media print {
     body { background: #fff; padding: 0; font-size: 7.95pt; line-height: 1.25; }
     .page { box-shadow: none; padding: 8.5mm 11mm; width: 100%; }
@@ -172,6 +178,12 @@
 <meta name="twitter:card" content="summary_large_image"/>
 </head>
 <body>
+<div class="toolbar no-print">
+  <a href="assets/Lokesh_Kumar_Resume.pdf?v=2027_v2" download>⬇ Download Official PDF</a>
+  <button onclick="window.print()">🖨️ Print Page</button>
+  <a href="index.html" class="secondary">← Back to Portfolio</a>
+</div>
+
 <div class="page">
 
   <div class="header">
@@ -382,12 +394,6 @@
     <span>ORCID: 0009-0006-6510-6393 &nbsp;·&nbsp; lokeshkumar.me</span>
   </div>
 
-</div>
-
-<div class="toolbar no-print">
-  <a href="assets/Lokesh_Kumar_Resume.pdf?v=2027_v2" download>⬇ Download Official PDF</a>
-  <button onclick="window.print()">🖨️ Print Page</button>
-  <a href="index.html" class="secondary">← Back to Portfolio</a>
 </div>
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fa9c6ce4a987430f84fca1fecac7699c"}'></script><!-- End Cloudflare Web Analytics -->
